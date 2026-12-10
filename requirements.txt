@@ -1,0 +1,7 @@
+streamlit
+streamlit-autorefresh
+google-genai
+requests
+pytz
+pandas
+pydeck
